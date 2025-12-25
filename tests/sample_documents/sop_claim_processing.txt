@@ -1,0 +1,84 @@
+STANDARD OPERATING PROCEDURE: CLAIM PROCESSING
+Effective Date: June 1, 2023
+Document Type: SOP
+Jurisdiction: CA
+
+SOP 1: INITIAL CLAIM REVIEW PROCESS
+
+Step 1: Case Intake
+- Receive claim notification
+- Verify claim type matches policy coverage
+- Confirm jurisdiction and policy effective date
+- Assign risk category (high, medium, low)
+
+Step 2: Initial Review Stage
+- Review all submitted documentation
+- Verify policy is active and effective
+- Check jurisdiction compliance
+- Assess risk category and apply appropriate procedures
+
+Step 3: Documentation Verification
+- Verify property location matches policy
+- Confirm flood event date is within coverage period
+- Review elevation certificates for high-risk zones
+- Check for policy exclusions
+
+SOP 2: HIGH-RISK CASE HANDLING
+
+For high-risk category cases:
+1. Expedite initial review (5 business days)
+2. Require senior adjuster review
+3. Enhanced documentation requirements
+4. Additional verification steps
+5. Compliance with both state and federal regulations
+
+SOP 3: JURISDICTION VERIFICATION
+
+All claims must verify:
+- Property jurisdiction matches policy jurisdiction
+- State-specific regulations are followed
+- Policy effective date meets jurisdiction requirements
+- Compliance with local regulations
+
+SOP 4: RISK CATEGORY ASSESSMENT
+
+Risk categories are assigned based on:
+- Property location (flood zone designation)
+- Historical flood risk
+- Property elevation
+- Mitigation measures in place
+
+High-risk cases require additional scrutiny and senior approval. Medium and low-risk cases follow standard procedures unless specific circumstances warrant escalation.
+
+SOP 5: CASE STAGE MANAGEMENT
+
+Initial Review Stage:
+- Complete within 10 business days (5 for high-risk)
+- Verify all required documentation
+- Check policy compliance
+- Make initial coverage determination
+
+If additional information is needed, case moves to information request stage. If all requirements are met, case proceeds to adjustment stage.
+
+SOP 6: DOCUMENTATION REQUIREMENTS BY CLAIM TYPE
+
+Flood Insurance Claims:
+- Policy declaration page
+- Flood event documentation
+- Damage assessment
+- Property location verification
+- Elevation certificate (if applicable)
+
+Property Insurance Claims:
+- Policy documentation
+- Property damage reports
+- Cause of loss verification
+- Coverage verification
+
+SOP 7: QUALITY ASSURANCE
+
+All claims processed in the initial review stage are subject to quality assurance review. High-risk cases receive mandatory QA review before final determination.
+
+
+
+

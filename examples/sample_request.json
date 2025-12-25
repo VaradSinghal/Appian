@@ -1,0 +1,14 @@
+{
+  "case_data": {
+    "claim_type": "flood_insurance",
+    "jurisdiction": "CA",
+    "case_stage": "initial_review",
+    "risk_category": "high",
+    "policy_effective_date": "2023-06-01"
+  },
+  "max_results": 5
+}
+
+
+
+

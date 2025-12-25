@@ -1,0 +1,45 @@
+{
+  "summary": "Based on the case context for a high-risk flood insurance claim in California at the initial review stage, the following regulations and procedures apply: High-risk properties require expedited processing (5 business days), enhanced documentation including elevation certificates, and senior adjuster approval. California-specific regulations mandate compliance with state Department of Insurance requirements, and properties in high-risk flood zones (Zones A, AE, V, VE) require mandatory coverage verification. The policy effective date of 2023-06-01 must be verified against the flood event date, and all documentation must comply with both state and federal regulations.",
+  "citations": [
+    {
+      "document": "sample_policy.txt",
+      "page": 1,
+      "paragraph_id": 2,
+      "relevance_score": 0.92,
+      "excerpt": "For high-risk properties, the initial review process must include verification of elevation certificates and assessment of flood mitigation measures. Case agents should prioritize high-risk cases for expedited processing."
+    },
+    {
+      "document": "regulations_ca_2023.txt",
+      "page": 1,
+      "paragraph_id": 4,
+      "relevance_score": 0.89,
+      "excerpt": "Initial Review Stage Requirements: All claims must receive initial review within 10 business days of filing. High-risk category claims require expedited processing (5 business days)."
+    },
+    {
+      "document": "sop_claim_processing.txt",
+      "page": 1,
+      "paragraph_id": 8,
+      "relevance_score": 0.87,
+      "excerpt": "For high-risk category cases: 1. Expedite initial review (5 business days) 2. Require senior adjuster review 3. Enhanced documentation requirements 4. Additional verification steps 5. Compliance with both state and federal regulations."
+    },
+    {
+      "document": "sample_policy.txt",
+      "page": 1,
+      "paragraph_id": 6,
+      "relevance_score": 0.85,
+      "excerpt": "California (CA) Specific Requirements: All claims must comply with California Department of Insurance regulations. Properties in coastal zones require additional documentation. Claims exceeding $100,000 require senior adjuster approval."
+    },
+    {
+      "document": "sample_policy.txt",
+      "page": 1,
+      "paragraph_id": 4,
+      "relevance_score": 0.83,
+      "excerpt": "Initial Review Stage: Verify policy effective date is on or before the flood event date. Confirm property location matches policy jurisdiction. Review elevation certificate for high-risk zones. Check for any policy exclusions or limitations."
+    }
+  ],
+  "retrieved_chunks": 5
+}
+
+
+
+
